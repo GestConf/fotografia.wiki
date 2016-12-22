@@ -13,6 +13,6 @@ Lista de links de aplicaciones necesarias para hacer funcionar la aplicacion "Fo
 
 5. Credenciales para la api de facebook:  https://developers.facebook.com
 
-Para el control del avance de las historias utilizamos JIRA, entrar al siguiente enlace:
+Para el control de las historias utilizamos JIRA, entrar al siguiente enlace:
 
 1. https://trello.com/b/f1u7L1ID/fotografia
