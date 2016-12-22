@@ -9,6 +9,6 @@ Lista de links de aplicaciones necesarias para hacer funcionar la aplicacion "Fo
 
 3. CodeIgniter 3.1.2 : http://www.codeigniter.com/download
 
-4. Credenciales para utilizar la api de google: https://console.developers.google.com/?hl=es-419&pli=1
+4. Credenciales para la api de google: https://console.developers.google.com/?hl=es-419&pli=1
 
-5. Credenciales para utilizar la api de facebook:  https://developers.facebook.com
+5. Credenciales para la api de facebook:  https://developers.facebook.com
