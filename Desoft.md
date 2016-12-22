@@ -13,6 +13,8 @@ Lista de links de aplicaciones necesarias para hacer funcionar la aplicacion "Fo
 
 5. Credenciales para la api de facebook:  https://developers.facebook.com
 
+6. para usar el QR: https://developers.google.com/chart/infographics/docs/qr_codes
+
 Para el control de las historias, utilizamos trello, entrar al siguiente enlace:
 
 1. https://trello.com/b/f1u7L1ID/fotografia
