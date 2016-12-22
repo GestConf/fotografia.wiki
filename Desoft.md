@@ -1,4 +1,4 @@
-![config](C:\Users\silvita\Desktop\silvia_tarjeta)Bienvenido a "fotografia" wiki!
+# ![config](C:\Users\silvita\Desktop\silvia_tarjeta)Bienvenido a "fotografia" wiki!
 
 Lista de links de aplicaciones necesarias para hacer funcionar la aplicacion "Fotografia"
 
